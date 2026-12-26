@@ -1,0 +1,9 @@
+/build/
+*.exe
+*.dll
+*.pdb
+*.user
+*.log
+.vs/
+.vscode/
+PROGRESS.md
